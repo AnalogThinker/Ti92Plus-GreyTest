@@ -55,6 +55,8 @@ The classic all-in-one card:
 - Centre 13-step IRE wedge
 - Native 4-shade bar blocks on the left and right
 - Double border to check the edges
+![Master Card](media/01.jpg)
+
 
 ### 2. IRE step wedge
 - 13-step luminance wedge with an IRE label under each step
