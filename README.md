@@ -57,11 +57,11 @@ The classic all-in-one card:
 - Double border to check the edges
 ![Master Card](media/01.jpg)
 
-
 ### 2. IRE step wedge
 - 13-step luminance wedge with an IRE label under each step
 - The four native shades as large labelled blocks
 - **PLUGE** strips on black and on white, with near-black and near-white steps for setting brightness and contrast
+![IRE Step Card](media/02.jpg)
 
 ### 3. Geometry
 - 16 px grid with a bright centre cross
@@ -69,15 +69,18 @@ The classic all-in-one card:
 - Corner target circles on grid intersections
 - Full-screen diagonals
 - Double border to check overscan and edges
+![Geometry Card](media/03.jpg)
 
 ### 4. Gradients
 - Two horizontal 49-level dithered ramps, one rising and one falling
 - Vertical ramp
 - Radial "spot" falloff
+![Gradiant Card](media/04.jpg)
 
 ### 5. Resolution
 - Vertical-line and horizontal-line multiburst at 16, 12, 8, 6, 4 and 2 px periods
 - Checkerboards at 8, 4, 2 and 1 px
+![Resolution Card](media/05.jpg)
 
 ### 6. Flat field
 - The whole screen is filled with a single level.
